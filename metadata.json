@@ -1,0 +1,6 @@
+{
+  "name": "Buybox Winner",
+  "description": "Otomatik Buybox fiyat takibi ve güncelleme sistemi. Komisyon tarifeleri ve Plus komisyon desteği ile en karlı fiyatı otomatik belirler.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}

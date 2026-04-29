@@ -1,0 +1,33 @@
+{
+  "appId": "com.boybox.winner",
+  "productName": "Boybox Winner",
+  "directories": {
+    "output": "electron-dist-v4"
+  },
+  "files": [
+    "dist/**/*",
+    "public/electron-main.cjs",
+    "public/preload.cjs",
+    "server.js",
+    "node_modules/**/*",
+    "package.json"
+  ],
+  "extraMetadata": {
+    "main": "public/electron-main.cjs"
+  },
+  "win": {
+    "target": [
+      {
+        "target": "nsis",
+        "arch": ["x64"]
+      }
+    ],
+    "icon": "icon.ico"
+  },
+  "nsis": {
+    "oneClick": false,
+    "allowToChangeInstallationDirectory": true,
+    "createDesktopShortcut": true,
+    "createStartMenuShortcut": true
+  }
+}
